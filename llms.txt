@@ -1,0 +1,19 @@
+# property-report-email-python
+
+> Typed Python service that turns property inspection data into a PDF email report.
+
+## What this repository proves
+
+User outcome: A typed property report workflow with a tested due-date decision and a runnable email script.
+Use case: property-report-email
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.email.send`
+
+Infrai capabilities used: email.send
+Runnable entry points: see README.md
+Verification sources: `test_property_report_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
